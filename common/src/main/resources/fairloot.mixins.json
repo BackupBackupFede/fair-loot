@@ -4,7 +4,14 @@
   "package": "net.emeraude.fairloot.mixin",
   "compatibilityLevel": "${mixin_compat}",
   "mixins": [
-    "DedicatedServerMixin"
+    "ChestBlockMixin",
+    "CommandsMixin",
+    "DedicatedServerMixin",
+    "HopperBlockEntityMixin",
+    "MinecraftServerMixin",
+    "RandomizableContainerBlockEntityMixin",
+    "ServerPlayerGameModeMixin",
+    "ServerPlayerMixin"
   ],
   "client": [],
   "injectors": {
