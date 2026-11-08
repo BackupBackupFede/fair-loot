@@ -3,7 +3,7 @@
   "id": "${mod_id}",
   "version": "${mod_version}",
   "name": "${mod_name}",
-  "description": "TODO one-paragraph description (this text is what Modrinth and CurseForge show).",
+  "description": "Every player gets their own loot in each chest, barrel and shulker box of the world. Server-side only: no client install, and your chests stay vanilla - remove the mod and the world is untouched.",
   "authors": ["${mod_author}"],
   "contact": {
     "homepage": "https://github.com/BackupBackupFede/${mod_repo}",

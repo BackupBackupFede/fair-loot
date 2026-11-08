@@ -12,7 +12,7 @@ authors = "${mod_author}"
 credits = "Support: https://ko-fi.com/acesoverdeuces777"
 displayURL = "https://github.com/BackupBackupFede/${mod_repo}"
 description = '''
-TODO description.
+Every player gets their own loot in each chest, barrel and shulker box of the world. Server-side only: no client install, and your chests stay vanilla - remove the mod and the world is untouched.
 
 Support: https://ko-fi.com/acesoverdeuces777
 '''
