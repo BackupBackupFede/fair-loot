@@ -6,7 +6,7 @@ Every chest, barrel and shulker box that the world generated with loot holds a s
 each player. The first one there no longer takes everything. Nobody opens a dungeon chest to find
 someone else's leftovers.
 
-Nothing to install on the client. Fabric and NeoForge, Minecraft 1.21.1, 26.2 and 26.3.
+Nothing to install on the client. Fabric and NeoForge, Minecraft 1.21.1, 26.2, 26.3 and 26.4.
 No dependencies.
 
 ## Your chests stay vanilla

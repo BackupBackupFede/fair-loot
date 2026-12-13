@@ -44,15 +44,15 @@ public final class FairLootCommands {
                 .then(Commands.argument("pos", BlockPosArgument.blockPos())
                     .executes(ctx -> onTarget(ctx, BlockPosArgument.getBlockPos(ctx, "pos"), FairLootCommands::check))))
             .then(Commands.literal("reset")
-                .requires(source -> Compat.hasPermission(source, OPERATOR))
+                .requires(Compat.requiresLevel(OPERATOR))
                 .executes(ctx -> onTarget(ctx, null, FairLootCommands::reset))
                 .then(Commands.argument("pos", BlockPosArgument.blockPos())
                     .executes(ctx -> onTarget(ctx, BlockPosArgument.getBlockPos(ctx, "pos"), FairLootCommands::reset))))
             .then(Commands.literal("settings")
-                .requires(source -> Compat.hasPermission(source, OPERATOR))
+                .requires(Compat.requiresLevel(OPERATOR))
                 .executes(FairLootCommands::settings))
             .then(Commands.literal("reload")
-                .requires(source -> Compat.hasPermission(source, OPERATOR))
+                .requires(Compat.requiresLevel(OPERATOR))
                 .executes(FairLootCommands::reload)));
     }
 

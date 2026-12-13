@@ -1,5 +1,6 @@
 package net.emeraude.fairloot;
 
+import net.emeraude.fairloot.compat.CommandTree;
 import com.mojang.authlib.GameProfile;
 import net.emeraude.fairloot.compat.Click;
 import net.emeraude.fairloot.compat.ClickRelayMenu;
@@ -66,7 +67,7 @@ public final class FairLootSelfTest {
         List<String> failures = new ArrayList<>();
         try {
             ServerLevel level = server.overworld();
-            check(failures, "commands", server.getCommands().getDispatcher().getRoot().getChild(FairLoot.MOD_ID) != null
+            check(failures, "commands", CommandTree.has(server, FairLoot.MOD_ID)
                 ? null : "/fairloot is not registered");
             check(failures, "per player", perPlayer(server, level, new BlockPos(0, Y, 0)));
             check(failures, "double chest", doubleChest(server, level, new BlockPos(4, Y, 0)));
