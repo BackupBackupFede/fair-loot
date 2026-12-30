@@ -1,5 +1,7 @@
 # Fair Loot
 
+[Download the latest release](https://github.com/BackupBackupFede/fair-loot/releases/latest) · [All projects](https://github.com/BackupBackupFede)
+
 **Everyone gets their own loot.**
 
 Every chest, barrel and shulker box that the world generated with loot holds a separate copy for
@@ -90,3 +92,7 @@ break, a save and reload), then replays it with the mod off as a witness.
 ## License
 
 MIT
+
+---
+
+See also: [fair-death](https://github.com/BackupBackupFede/fair-death) · [fair-sleep](https://github.com/BackupBackupFede/fair-sleep)
